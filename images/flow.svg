@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1268" viewBox="0 0 760 1268" font-family="Segoe UI, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8B949E"/></marker><filter id="sh" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.35"/></filter></defs>
+<rect x="0" y="0" width="760" height="1268" rx="16" fill="#0D1117"/>
+<text x="380.0" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#F0F6FC">CVA6 on ASAP7 — RTL-to-GDSII Flow</text>
+<rect x="52.3" y="60" width="14" height="14" rx="3" fill="#4F46E5"/>
+<text x="72.3" y="72" font-size="12.5" fill="#C9D1D9">Front-end</text>
+<rect x="169.9" y="60" width="14" height="14" rx="3" fill="#0D9488"/>
+<text x="189.9" y="72" font-size="12.5" fill="#C9D1D9">Floorplan &amp; Power</text>
+<rect x="320.5" y="60" width="14" height="14" rx="3" fill="#D97706"/>
+<text x="340.5" y="72" font-size="12.5" fill="#C9D1D9">Placement &amp; CTS</text>
+<rect x="461.2" y="60" width="14" height="14" rx="3" fill="#DB2777"/>
+<text x="481.2" y="72" font-size="12.5" fill="#C9D1D9">Routing &amp; Timing</text>
+<rect x="595.3" y="60" width="14" height="14" rx="3" fill="#16A34A"/>
+<text x="615.3" y="72" font-size="12.5" fill="#C9D1D9">Finishing &amp; Signoff</text>
+<circle cx="80" cy="141.0" r="17" fill="#4F46E5" filter="url(#sh)"/>
+<text x="80" y="146.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+<rect x="120" y="110" width="600" height="62" rx="10" fill="#161B22" stroke="#4F46E5" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="110" width="8" height="62" rx="4" fill="#4F46E5"/>
+<text x="144" y="136" font-size="17" font-weight="700" fill="#F0F6FC">RTL</text>
+<text x="144" y="158" font-size="13.5" fill="#9DA7B3">CVA6 cv32a6_imac_sv32 · RV32IMAC · 32 SRAM macros</text>
+<line x1="420.0" y1="174" x2="420.0" y2="194" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="229.0" r="17" fill="#4F46E5" filter="url(#sh)"/>
+<text x="80" y="234.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+<rect x="120" y="198" width="600" height="62" rx="10" fill="#161B22" stroke="#4F46E5" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="198" width="8" height="62" rx="4" fill="#4F46E5"/>
+<text x="144" y="224" font-size="17" font-weight="700" fill="#F0F6FC">Synthesis</text>
+<text x="144" y="246" font-size="13.5" fill="#9DA7B3">Cadence Genus · multi-Vt RVT + SLVT · 800 MHz met</text>
+<line x1="420.0" y1="262" x2="420.0" y2="282" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="317.0" r="17" fill="#4F46E5" filter="url(#sh)"/>
+<text x="80" y="322.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="120" y="286" width="600" height="62" rx="10" fill="#161B22" stroke="#4F46E5" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="286" width="8" height="62" rx="4" fill="#4F46E5"/>
+<text x="144" y="312" font-size="17" font-weight="700" fill="#F0F6FC">Logic Equivalence (LEC)</text>
+<text x="144" y="334" font-size="13.5" fill="#9DA7B3">Conformal · RTL vs netlist PASSED (13,132 points)</text>
+<line x1="420.0" y1="350" x2="420.0" y2="370" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="405.0" r="17" fill="#0D9488" filter="url(#sh)"/>
+<text x="80" y="410.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">4</text>
+<rect x="120" y="374" width="600" height="62" rx="10" fill="#161B22" stroke="#0D9488" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="374" width="8" height="62" rx="4" fill="#0D9488"/>
+<text x="144" y="400" font-size="17" font-weight="700" fill="#F0F6FC">Floorplan</text>
+<text x="144" y="422" font-size="13.5" fill="#9DA7B3">32 macros · halos · 591 I/O pins · 4,731 well taps</text>
+<line x1="420.0" y1="438" x2="420.0" y2="458" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="493.0" r="17" fill="#0D9488" filter="url(#sh)"/>
+<text x="80" y="498.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">5</text>
+<rect x="120" y="462" width="600" height="62" rx="10" fill="#161B22" stroke="#0D9488" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="462" width="8" height="62" rx="4" fill="#0D9488"/>
+<text x="144" y="488" font-size="17" font-weight="700" fill="#F0F6FC">Power Plan</text>
+<text x="144" y="510" font-size="13.5" fill="#9DA7B3">M8/M9 ring · M5/M6 stripes · M1 rails · 0 DRC</text>
+<line x1="420.0" y1="526" x2="420.0" y2="546" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="581.0" r="17" fill="#D97706" filter="url(#sh)"/>
+<text x="80" y="586.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">6</text>
+<rect x="120" y="550" width="600" height="62" rx="10" fill="#161B22" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="550" width="8" height="62" rx="4" fill="#D97706"/>
+<text x="144" y="576" font-size="17" font-weight="700" fill="#F0F6FC">Placement</text>
+<text x="144" y="598" font-size="13.5" fill="#9DA7B3">Timing-driven · overflow 0.02% · pre-CTS optimization</text>
+<line x1="420.0" y1="614" x2="420.0" y2="634" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="669.0" r="17" fill="#D97706" filter="url(#sh)"/>
+<text x="80" y="674.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">7</text>
+<rect x="120" y="638" width="600" height="62" rx="10" fill="#161B22" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="638" width="8" height="62" rx="4" fill="#D97706"/>
+<text x="144" y="664" font-size="17" font-weight="700" fill="#F0F6FC">Clock Tree Synthesis</text>
+<text x="144" y="686" font-size="13.5" fill="#9DA7B3">3 iterations · NDRs · 179 buffers · skew 37 ps</text>
+<line x1="420.0" y1="702" x2="420.0" y2="722" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="757.0" r="17" fill="#D97706" filter="url(#sh)"/>
+<text x="80" y="762.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">8</text>
+<rect x="120" y="726" width="600" height="62" rx="10" fill="#161B22" stroke="#D97706" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="726" width="8" height="62" rx="4" fill="#D97706"/>
+<text x="144" y="752" font-size="17" font-weight="700" fill="#F0F6FC">Post-CTS Optimization</text>
+<text x="144" y="774" font-size="13.5" fill="#9DA7B3">Setup · DRV · hold (hold uncertainty 63 → 20 ps)</text>
+<line x1="420.0" y1="790" x2="420.0" y2="810" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="845.0" r="17" fill="#DB2777" filter="url(#sh)"/>
+<text x="80" y="850.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">9</text>
+<rect x="120" y="814" width="600" height="62" rx="10" fill="#161B22" stroke="#DB2777" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="814" width="8" height="62" rx="4" fill="#DB2777"/>
+<text x="144" y="840" font-size="17" font-weight="700" fill="#F0F6FC">Routing</text>
+<text x="144" y="862" font-size="13.5" fill="#9DA7B3">NanoRoute M1–M9 · timing + SI driven · 0 DRC</text>
+<line x1="420.0" y1="878" x2="420.0" y2="898" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="933.0" r="17" fill="#DB2777" filter="url(#sh)"/>
+<text x="80" y="938.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">10</text>
+<rect x="120" y="902" width="600" height="62" rx="10" fill="#161B22" stroke="#DB2777" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="902" width="8" height="62" rx="4" fill="#DB2777"/>
+<text x="144" y="928" font-size="17" font-weight="700" fill="#F0F6FC">Post-Route Optimization</text>
+<text x="144" y="950" font-size="13.5" fill="#9DA7B3">OCV + CPPR + SI · setup +29 ps · hold +4 ps</text>
+<line x1="420.0" y1="966" x2="420.0" y2="986" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="1021.0" r="17" fill="#16A34A" filter="url(#sh)"/>
+<text x="80" y="1026.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">11</text>
+<rect x="120" y="990" width="600" height="62" rx="10" fill="#161B22" stroke="#16A34A" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="990" width="8" height="62" rx="4" fill="#16A34A"/>
+<text x="144" y="1016" font-size="17" font-weight="700" fill="#F0F6FC">Fillers &amp; Decaps</text>
+<text x="144" y="1038" font-size="13.5" fill="#9DA7B3">126,363 cells · 100% row fill</text>
+<line x1="420.0" y1="1054" x2="420.0" y2="1074" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="1109.0" r="17" fill="#16A34A" filter="url(#sh)"/>
+<text x="80" y="1114.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">12</text>
+<rect x="120" y="1078" width="600" height="62" rx="10" fill="#161B22" stroke="#16A34A" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="1078" width="8" height="62" rx="4" fill="#16A34A"/>
+<text x="144" y="1104" font-size="17" font-weight="700" fill="#F0F6FC">Signoff Checks</text>
+<text x="144" y="1126" font-size="13.5" fill="#9DA7B3">verify_drc 0 · connectivity 0 · power 0 opens</text>
+<line x1="420.0" y1="1142" x2="420.0" y2="1162" stroke="#8B949E" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="80" cy="1197.0" r="17" fill="#16A34A" filter="url(#sh)"/>
+<text x="80" y="1202.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">13</text>
+<rect x="120" y="1166" width="600" height="62" rx="10" fill="#161B22" stroke="#16A34A" stroke-width="2" filter="url(#sh)"/>
+<rect x="120" y="1166" width="8" height="62" rx="4" fill="#16A34A"/>
+<text x="144" y="1192" font-size="17" font-weight="700" fill="#F0F6FC">GDSII + Netlists</text>
+<text x="144" y="1214" font-size="13.5" fill="#9DA7B3">114 MB GDS · logical + physical netlists</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMjdlNTVkYS04NTU3LTRkYzYtOTRjNy1mMDg3MDI1MTkxNTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCph91VFezzNxe6KUeKo3sAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZmYyY2E3MS01NWU2LTQ1YjUtOTE5Mi00NmY1OTAxYzUzZThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDUc/xnL9Wt8mmEOlua12xQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggMxfgMlLD8B0RSaMgRoPYOSxsJX/DqjLkpDDkliPeHpykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNvZnE36Xu9MnEXOTz8cS+sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIORecIoQHW2KoYiFiBPtrOzAW8hYwB+R4KmH6cWWVhdsZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSdLZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIyN2U1NWRhLTg1NTctNGRjNi05NGM3LWYwODcwMjUxOTE1NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY4YTQxNjc1LTUxYWItNDdjMS1hOGI0LWMxN2Y5NTkzZTcwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAzF+AyUsPwHRFJoyBGg9g5LGwlf8OqMuSkMOSWI94enKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUxz7h6Kocg0ZWInMl7acTtQ/T1BKohOQTGHXfAP2kmmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWPKbuOtvYYL3TWvwy1HuZ9mVOnZ5RoRBr2okKiToBtx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIHYmDhgcIU4SfVcYjeBhOIFT+vurosO/VhrQsokIYugk5eV3FlCofTzsclDoRinIeYpolfjMp80PWhyiP8pWgQ=</c2pa:manifest></metadata></svg>
