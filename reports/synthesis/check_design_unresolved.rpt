@@ -1,0 +1,13 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'cva6_pd_top'
+
+design 'cva6_pd_top' has the following empty module(s)
+unread
+Total number of empty modules in design 'cva6_pd_top' : 1
+
+  Done Checking the design.
